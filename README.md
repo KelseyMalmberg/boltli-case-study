@@ -1,8 +1,8 @@
 # Boltli: a case study
 
-Boltli is an iPhone learning app that turns the real situations in your life into short, game-like lessons. You tell it what you need to do, like ordering orange wine in Mexico City and talking grapes with the sommelier, and it builds a lesson for that moment, ending in a role-play with a character from that scene.
+Boltli is a native learning app that turns the real situations in your life into short, game-like lessons. You tell it what you need to do, like ordering orange wine in Mexico City and talking grapes with the sommelier, and it builds a lesson for that moment, ending in a role-play with a character from that scene.
 
-I directed and built Boltli with Claude Code. It went from first commit to a build my testers could open on their phones in three days.
+I directed and built Boltli with Claude Code, and Claude also runs inside the app itself. It writes every lesson for the person using it, in real time, and plays the characters they talk to. No two learners get the same course. It went from first commit to a build my testers could open on their phones in three days.
 
 <p align="center">
   <img src="media/lesson.webp" width="300" alt="A full Boltli lesson: matching words, a picture round, listening, fill the blank, build the sentence, a speaking round, a speed round and the celebration">
@@ -13,7 +13,7 @@ I directed and built Boltli with Claude Code. It went from first commit to a bui
 
 | | |
 | --- | --- |
-| **What** | A personalized learning app for iPhone. 40 languages, plus a course on using AI in everyday life. |
+| **What** | A native learning app, personalized for each learner in real time by Claude. 40 languages, plus a course on using AI in everyday life. |
 | **My role** | Product lead and designer. I set the direction, made every product and design call, and reviewed each build on my phone. Claude Code wrote and tested the code. |
 | **Timeline** | First commit on November 4, 2026. A tester build was live on November 6. 38 commits in the first week. |
 | **Built with** | Expo and React Native, Reanimated, Skia, a small server on EAS Hosting, and Claude models for writing lessons and playing role-play partners. |
@@ -27,7 +27,7 @@ I wanted three things in one app:
 
 1. Lessons built from the conversations a learner actually has coming up.
 2. The pull of a game, so a lesson feels like a quick win and not homework.
-3. A finish that feels native to the iPhone, because polish is what keeps people coming back.
+3. A finish that feels truly native on the phone, because polish is what keeps people coming back.
 
 ## What it does
 
@@ -102,7 +102,7 @@ The AI key lives only on the server, never in the app. The server only answers t
 
 ```mermaid
 flowchart TD
-  L["Learner: goals, level, interests"] --> A["Boltli app on iPhone"]
+  L["Learner: goals, level, interests"] --> A["Boltli app on the phone"]
   A -- "asks for a lesson" --> S["Boltli server"]
   S --> D["Draft: Claude Sonnet writes the lesson as structured data"]
   D --> C["Check: a native editor or fact-checker sends back only fixes"]
@@ -113,7 +113,7 @@ flowchart TD
   S --> H["Claude Haiku plays the character"]
 ```
 
-- **The app** is one fixed engine, built with Expo and React Native. Everything personal is data: the courses, the lessons, the companion, the theme.
+- **The app** is one fixed engine, built with Expo and React Native, so one codebase can ship on both iPhone and Android. Everything personal is data: the courses, the lessons, the companion, the theme.
 - **The server** is the only part that talks to the AI. It holds the key, runs the two passes, and checks every lesson against the format before the app sees it.
 - **Game rounds** like the picture round and the speed round are built by the app from the lesson's words, with no extra AI call.
 - **Progress** lives on the phone: lessons, spaced-repetition review, XP, streaks and streak passes.
@@ -131,7 +131,7 @@ I'm not an engineer, so I ran Boltli the way I run any product, with Claude Code
 
 - **A tighter design system.** Every card, choice and bubble becomes one glass container with a few clear rules. An outline appears only on a right or wrong answer. One color means "chosen." Corners scale with size so every container looks equally round. I'm building it in Figma next to Apple's iOS 27 kit.
 - **More companions,** and later, companions made from the learner's own photos.
-- **A release build** for the App Store.
+- **Release builds** for the App Store and Google Play.
 
 ## About me
 
