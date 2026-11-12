@@ -101,7 +101,7 @@ The AI key lives only on the server, never in the app. The server only answers t
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   L["Learner: goals, level, interests"] --> A["Boltli app on iPhone"]
   A -- "asks for a lesson" --> S["Boltli server"]
   S --> D["Draft: Claude Sonnet writes the lesson as structured data"]
