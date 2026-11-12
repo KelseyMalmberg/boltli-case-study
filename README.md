@@ -7,7 +7,7 @@ I directed and built Boltli with Claude Code, and Claude also runs inside the ap
 <p align="center">
   <img src="media/lesson.webp" width="300" alt="A full Boltli lesson: matching words, a picture round, listening, fill the blank, build the sentence, a speaking round, a speed round and the celebration">
 </p>
-<p align="center"><sub>A full lesson, played at 1.4x speed. Recorded from the app on the iPhone simulator. <a href="media/lesson.mp4">Watch it as a video</a>.</sub></p>
+<p align="center"><sub>A full lesson, played at 1.4x speed. Recorded from the app running in a phone simulator. <a href="media/lesson.mp4">Watch it as a video</a>.</sub></p>
 
 ## At a glance
 
@@ -19,23 +19,36 @@ I directed and built Boltli with Claude Code, and Claude also runs inside the ap
 | **Built with** | Expo and React Native, Reanimated, Skia, a small server on EAS Hosting, and Claude models for writing lessons and playing role-play partners. |
 | **Status** | Private beta with invited testers. The code stays private. This repo is the write-up. |
 
-## The problem
+## Why I built it
 
-Language apps teach everyone the same course. You learn "the cat drinks milk" when what you actually need is to order dinner in Mexico City next month. Generic lessons are easy to drop, because they never pay off in your real life.
+Most learning apps weren't made with adults in mind. They lean on cartoon characters and childish graphics, and they teach the textbook version of a subject, in the same order, to everyone. None of it felt relevant to my life.
 
-I wanted three things in one app:
+Apps like Duolingo are great at the basics, but they teach them in textbook order. If I want the Spanish I'll actually use at dinner next week, I have to work through every noun and conjugation first. I wanted learners to skip the fixed path and learn exactly what they need, exactly when they need it.
 
-1. Lessons built from the conversations a learner actually has coming up.
-2. The pull of a game, so a lesson feels like a quick win and not homework.
-3. A finish that feels truly native on the phone, because polish is what keeps people coming back.
+That's the premise of the whole platform: depth of personalization. Not just picking an avatar, a username, a language or whether to practice speaking, but making every lesson about exactly what the learner is trying to do.
+
+What I set out to build:
+
+1. **Personal all the way down.** Everything from what you learn to how you learn it. Learners set their own goals in their own words, and the AI builds custom lessons around them in real time.
+2. **Learning as a game.** A lesson can be one quick round or a longer session. Streaks, XP and small celebrations make people want to come back tomorrow.
+3. **An app that feels like yours.** Learners shape the look and feel, from a theme pulled from their own photos to the companion who cheers them on. When an app feels like something you made, you're comfortable in it, and you come back. It's stickier.
+4. **Not just languages.** Boltli is powered by AI from the ground up, so it can grow into any subject AI can build a custom lesson and a grading rubric around. Languages came first.
+5. **A finish that feels truly native,** because polish is what keeps people coming back.
+
+### Why "AI for Your Real Life" came next
+
+Teaching everyday people to use AI well is a problem no one has really solved. The companies making these tools mostly leave people to figure out how to prompt them on their own. A whole market of courses has popped up, and new plugins, connectors and tools arrive every week, so the gap keeps growing. There still isn't a simple way for a regular person to learn how to use AI, get better at it, and see how it helps in daily life, without it feeling like going back to school or reading documentation.
+
+So the second course teaches exactly that, the same way Boltli teaches a language. It's built around the learner's own tasks, a few minutes at a time, and it's meant to be fun and encouraging.
 
 ## What it does
 
 - **Your goals become lessons.** A learner describes one to three real situations. Each one becomes a unit with key words and phrases, short notes, a run of exercises, and a role-play "boss level" set in that exact situation.
+- **No fixed path.** There's no textbook order to work through. Learners jump straight to whatever they need right now, and add new goals whenever life brings one.
 - **More than languages.** Boltli teaches the 40 languages Duolingo offers, each in the variety the learner picks (Mexico City or Madrid Spanish, for example). It also has a first non-language course, "AI for Your Real Life," where the role-play is practice writing real prompts.
 - **A game first.** Matching, listening, fill the blank, build the sentence, picture rounds and a speed round. XP, streaks, streak passes, combos and a celebration at the end of every lesson.
 - **A role-play to finish.** The learner chats with a character, like a sommelier at a natural-wine bar, and gets gentle feedback on each reply.
-- **It looks like you.** Add a few photos and the whole app re-themes from their colors. Pick a companion (a boxer, a red panda or a lemur) who cheers you on through every answer.
+- **It looks like you.** Add a few photos and the whole app re-themes from their colors. Pick a companion (a boxer, a red panda or a lemur) who cheers you on through every answer, dress up its stage and effects, and pick a sound pack.
 
 ## Screens
 
@@ -92,7 +105,7 @@ Speaking practice is off by default. Every round, including the role-play, can b
 
 ### 6. The feel is part of the product
 
-Animations and gestures run on the phone's UI thread, so they stay smooth. Every answer and celebration has a haptic. Panels use Apple's Liquid Glass on iOS 26 and later, with a frosted fallback. The main button is a custom glass shader whose liquid glows along its rim and floods when you press it. Everything respects Reduce Motion and Reduce Transparency.
+Animations and gestures run on the phone's UI thread, so they stay smooth. Every answer and celebration has a haptic. Panels use Apple's Liquid Glass where the phone supports it, and frosted glass everywhere else. The main button is a custom glass shader whose liquid glows along its rim and floods when you press it. Everything respects Reduce Motion and Reduce Transparency.
 
 ### 7. Guardrails on cost and privacy
 
@@ -129,7 +142,7 @@ I'm not an engineer, so I ran Boltli the way I run any product, with Claude Code
 
 ## What I'm working on now
 
-- **A tighter design system.** Every card, choice and bubble becomes one glass container with a few clear rules. An outline appears only on a right or wrong answer. One color means "chosen." Corners scale with size so every container looks equally round. I'm building it in Figma next to Apple's iOS 27 kit.
+- **A tighter design system.** Every card, choice and bubble becomes one glass container with a few clear rules. An outline appears only on a right or wrong answer. One color means "chosen." Corners scale with size so every container looks equally round. I'm building it in Figma next to Apple's own design kit.
 - **More companions,** and later, companions made from the learner's own photos.
 - **Release builds** for the App Store and Google Play.
 
