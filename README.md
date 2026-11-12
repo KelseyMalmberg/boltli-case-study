@@ -83,15 +83,7 @@ After the first model drafts a lesson, a second pass reviews it, as a native edi
 
 ### 3. The right model for each job
 
-Lessons use Claude Sonnet. Role-play turns use Claude Haiku, which costs about a twentieth as much and handles short, quick replies well. I measured real costs in November 2026:
-
-| Activity | Cost |
-| --- | --- |
-| One lesson in a Latin-alphabet language | 5 to 6¢ |
-| One lesson with reading help (Japanese, Hindi, Arabic) | about 9¢ |
-| One AI-course lesson | about 6¢ |
-| A whole role-play, 5 to 10 turns | well under 1¢ |
-| Practice, review and replaying a lesson | free |
+Lessons use Claude Sonnet, where quality matters most. Role-play turns use Claude Haiku, which is much lighter and handles short, quick replies well.
 
 ### 4. Courses, not Spanish
 
