@@ -87,7 +87,7 @@ Lessons use Claude Sonnet, where quality matters most. Role-play turns use Claud
 
 ### 4. Courses, not Spanish
 
-The first version taught only Mexican Spanish. On day two I asked for any language and any topic. The answer was to turn everything a course needs into data: the varieties, the alphabet, right-to-left text, reading help like romaji or pinyin, polite and casual forms, and a beta label where the AI is less reliable. Adding a language is now one entry in a catalog, not new code.
+The first version taught only Mexican Spanish. On day two I asked for any language and any topic. The answer was to describe every course as data, so adding a language is one entry in a catalog, not new code.
 
 ### 5. Games first, voice optional
 
@@ -107,21 +107,16 @@ The AI key lives only on the server, never in the app. The server only answers t
 
 ```mermaid
 flowchart TD
-  L["Learner: goals, level, interests"] --> A["Boltli app on the phone"]
+  L["Learner sets goals in their own words"] --> A["Boltli app"]
   A -- "asks for a lesson" --> S["Boltli server"]
-  S --> D["Draft: Claude Sonnet writes the lesson as structured data"]
-  D --> C["Check: a native editor or fact-checker sends back only fixes"]
-  C --> V["Validator repairs or drops anything that doesn't fit"]
-  V -- "lesson data" --> A
-  A --> T["Fixed exercise templates draw the lesson"]
-  A -- "role-play replies" --> S
-  S --> H["Claude Haiku plays the character"]
+  S -- "writes and checks it for this learner" --> AI["Claude"]
+  AI --> S
+  S -- "a personalized lesson" --> A
 ```
 
-- **The app** is one fixed engine, built with Expo and React Native, so one codebase can ship on both iPhone and Android. Everything personal is data: the courses, the lessons, the companion, the theme.
-- **The server** is the only part that talks to the AI. It holds the key, runs the two passes, and checks every lesson against the format before the app sees it.
-- **Game rounds** like the picture round and the speed round are built by the app from the lesson's words, with no extra AI call.
-- **Progress** lives on the phone: lessons, spaced-repetition review, XP, streaks and streak passes.
+- **The app** is one engine, built with Expo and React Native, so one codebase can ship on both iPhone and Android. Everything personal is data: the courses, the lessons, the companion, the theme.
+- **The server** is the only part that talks to the AI, and it holds the key. Every lesson is written and checked for one learner before the app sees it.
+- **Progress** lives on the phone: lessons, review, XP, streaks and streak passes.
 
 ## How I worked with Claude Code
 
