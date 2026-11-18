@@ -5,9 +5,9 @@ Boltli is a native learning app that turns the real situations in your life into
 I directed and built Boltli with Claude Code, and Claude also runs inside the app itself. It writes every lesson for the person using it, in real time, and plays the characters they talk to. No two learners get the same course. It went from first commit to a build my testers could open on their phones in three days.
 
 <p align="center">
-  <img src="media/lesson.webp" width="300" alt="A full Boltli lesson: matching words, a picture round, listening, fill the blank, build the sentence, a speaking round, a speed round and the celebration">
+  <img src="media/lesson.webp" width="300" alt="Boltli from Home: the companion and stats, a goal's lesson page, then a full lesson with matching words, a picture round, listening, fill the blank, build the sentence, a speaking round and a speed round, the celebration, and back to Home">
 </p>
-<p align="center"><sub>A full lesson, played at 1.4x speed. Recorded from the app running in a phone simulator. <a href="media/lesson.mp4">Watch it as a video</a>.</sub></p>
+<p align="center"><sub>From Home into a full lesson and back, played at 1.4x speed. Recorded from the app running in a phone simulator. <a href="media/lesson.mp4">Watch it as a video</a>.</sub></p>
 
 ## At a glance
 
