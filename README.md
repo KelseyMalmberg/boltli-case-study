@@ -5,9 +5,9 @@ Boltli is a native learning app that turns the real situations in your life into
 I directed and built Boltli with Claude Code, and Claude also runs inside the app itself. It writes every lesson for the person using it, in real time, and plays the characters they talk to. No two learners get the same course. It went from first commit to a build my testers could open on their phones in three days, and it has shipped to testers week after week since.
 
 <p align="center">
-  <img src="media/lesson.webp" width="300" alt="Boltli from Home: the companion and stats, a goal's lesson page, then a full lesson with matching words, a picture round, listening, fill the blank, build the sentence, a speaking round and a speed round, the celebration, and back to Home">
+  <img src="media/lesson.webp" width="300" alt="Boltli from the Today tab: a flight through the storm to Challenge 1's Lesson, its card and the challenge page, then the Lesson's rounds (matching words, a picture round, listening, fill the blank, build the sentence, speaking, a longer listening round and the Lightning Round), the celebration, and back to Today, which flies on to the Roleplay">
 </p>
-<p align="center"><sub>A full lesson, played at 1.4x speed and recorded in a phone simulator on November 18. That build still had a single Home screen and confetti. Both are gone now, as the screens below show. <a href="media/lesson.mp4">Watch it as a video</a>.</sub></p>
+<p align="center"><sub>The current app, recorded in a phone simulator on December 14 at real speed. It opens on the Today tab, plays one Lesson with every answer right, and flies on to the Roleplay. <a href="media/lesson.mp4">Watch it as a video</a>.</sub></p>
 
 ## At a glance
 
